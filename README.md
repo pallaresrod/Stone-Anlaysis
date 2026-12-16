@@ -143,6 +143,5 @@ The tests cover argument parsing, the FFT and inverse FFT, the frequency table, 
 
 # Developers
 Duo project done by:
-
-Pol Cortadellas (@polcortadellas)
-Ana Pallarés (@pallaresrod)
+- Pol Cortadellas (@polcortadellas)
+- Ana Pallarés (@pallaresrod)
