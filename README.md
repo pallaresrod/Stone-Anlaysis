@@ -141,7 +141,7 @@ make tests_run
 ```
 The tests cover argument parsing, the FFT and inverse FFT, the frequency table, WAV header validation, the analyzer, and full cypher/decypher round trips, including the error cases. Compiling with `--coverage` produces `.gcno` and `.gcda` files, which `gcovr` or `lcov` can read.
 
-# Developers
+## Developers
 Project done by:
-- Pol Cortadellas (@polcortadellas)
-- Ana Pallarés (@pallaresrod)
+- Pol Cortadellas [(@polcortadellas)](https://github.com/polcortadellas)
+- Ana Pallarés [(@pallaresrod)](https://github.com/pallaresrod)
